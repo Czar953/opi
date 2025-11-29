@@ -1,0 +1,106 @@
+/* PAGE */
+body {
+    margin: 0;
+    background: #faf8ef;
+    font-family: "Poppins", Arial, sans-serif;
+    color: #444;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 5vw; /* responsive gap */
+    flex-wrap: wrap; /* allow wrapping on smaller screens */
+}
+
+/* MINI BOARD */
+.board {
+    background: #bbada0;
+    padding: 2vw;
+    border-radius: 12px;
+    display: grid;
+    width: 30vw;
+    height: 30vw;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 2vw;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.tile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 5vw;
+    font-weight: bold;
+    border-radius: 10px;
+    color: #f9f6f2;
+    transition: transform 0.15s ease;
+}
+
+.tile:hover {
+    transform: scale(1.08);
+}
+
+/* TILE COLORS */
+.t0 { background: #cdc1b4; color: #776e65; }
+.t2 { background: #eee4da; color: #776e65; }
+.t4 { background: #ede0c8; color: #776e65; }
+.t8 { background: #f2b179; }
+
+/* MENU */
+.menu {
+    width: 25vw;
+    min-width: 180px;
+}
+
+.title {
+    font-size: 5vw;
+    margin-bottom: 2vw;
+    font-weight: 700;
+    text-align: center;
+    min-font-size: 24px;
+    
+}
+
+/* BUTTONS */
+.btn {
+    width: 100%;
+    padding: 1.5vw;
+    margin: 1vw 0;
+    background: #776e65;
+    border: none;
+    border-radius: 40px;
+    color: white;
+    font-size: 1.8vw;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.15s;
+    min-font-size: 16px;
+    min-height: 40px;
+}
+
+.btn:hover {
+    background: #5e564f;
+    transform: scale(1.02);
+}
+
+/* Responsive adjustments for tablet */
+@media (max-width: 900px) {
+    .board { width: 40vw; height: 40vw; padding: 3vw; gap: 3vw; }
+    .tile { font-size: 7vw; }
+    .menu { width: 35vw; }
+    .title { font-size: 7vw; }
+    .btn { font-size: 3vw; padding: 2vw; }
+}
+
+/* Responsive adjustments for phone */
+@media (max-width: 600px) {
+    .container { flex-direction: column; gap: 5vw; }
+    .board { width: 80vw; height: 80vw; padding: 4vw; gap: 4vw; }
+    .tile { font-size: 12vw; }
+    .menu { width: 90vw; }
+    .title { font-size: 10vw; }
+    .btn { font-size: 5vw; padding: 4vw; }
+}
